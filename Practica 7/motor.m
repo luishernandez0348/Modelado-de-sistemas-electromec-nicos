@@ -1,9 +1,9 @@
 function dy = motor(t,y)
 
-%Definición de parámetros:
+%DefiniciÃ³n de parÃ¡metros:
 
 R = 2;
-V = 12;
+V = 5;
 K = .01;
 B = .0012;
 L = .023;
@@ -14,8 +14,9 @@ T = 0;
 
 dy = zeros(3,1);
 
-%Definición dinámica del sistema:
+%DefiniciÃ³n dinÃ¡mica del sistema:
 
 dy (1) = ((V-(K*y(3))-(R*y(1)))/(L));
 dy (2) = y(3);
+
 dy (3) = (((K*y(1))-(T)-(B*y(3)))/(J));
